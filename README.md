@@ -322,17 +322,7 @@ MIT License © 2024 Iris Classification Project
 
 ---
 
-## 📚 Citation
 
-```bibtex
-@software{iris_classification_2024,
-  title = {Iris Species Classification - Advanced Neural Network},
-  author = {Your Name},
-  year = {2024},
-  url = {https://github.com/yourusername/iris-classification},
-  version = {2.0.0}
-}
-```
 
 ---
 
@@ -347,7 +337,4 @@ MIT License © 2024 Iris Classification Project
 
 ## 📞 Contact
 
-* **Author:** Sourish Dey
-* **Email:** (sourish713321@gmail.com)
-* **LinkedIn:** [Sourish Dey ](https://www.linkedin.com/in/sourish-dey-20b170206/)
-* **Instagram:** [Sourish Dey](https://www.instagram.com/sourish_dey_/)
+* **Author:** Arunima Dutta
